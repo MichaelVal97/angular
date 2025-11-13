@@ -1,0 +1,10 @@
+<h2>Lista de Tareas</h2>
+
+<ul>
+  <li *ngFor="let tarea of tareas">
+    {{ tarea.titulo }}
+    <button (click)="eliminar(tarea.id)">Eliminar</button>
+  </li>
+</ul>
+
+<p *ngIf="tareas.length === 0">¡No hay tareas pendientes en este momento!</p>
